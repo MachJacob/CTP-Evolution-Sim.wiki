@@ -1,1 +1,1 @@
-The video will be found here when complete.
+The video is not yet uploaded. It will be found here when it is complete.
