@@ -1,1 +1,1 @@
-The video is not yet uploaded. It will be found here when it is complete.
+[The video can be found here](https://youtu.be/m5YDhChkxjE).
